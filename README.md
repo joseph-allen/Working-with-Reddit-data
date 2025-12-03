@@ -23,13 +23,13 @@ You will need to install PRAW.
 
 Click the button to open an editable version of the Reddit scraping demo. This may take a minute to start. You won't be able to run this without generating your own Reddit API keys. We recommend creating a separate Reddit account for API keys.
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/UKDataServiceOpen/working-with-twitter-data/HEAD?urlpath=%2Fdoc%2Ftree%2FReddit-Scrape-Demo.ipynb)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/joseph-allen/Working-with-Reddit-data/HEAD?urlpath=%2Fdoc%2Ftree%2F%2FReddit-Scrape-Demo.ipynb)
 
 ### Reddit Preprocessing Binder Link
 
 This notebook outlines exploration of Reddit data, tidying, basic graph plotting and wordcloud generation.
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/UKDataServiceOpen/working-with-twitter-data/HEAD?urlpath=%2Fdoc%2Ftree%2FRedditPreprocessing.ipynb)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/joseph-allen/Working-with-Reddit-data/HEAD?urlpath=%2Fdoc%2Ftree%2F%2FRedditPreprocessing.ipynb)
 
 ## Requirements
 
